@@ -4203,7 +4203,7 @@ end)
     particle.Rate = 0 -- sem emissão contínua
     particle.Enabled = false -- usamos Emit() pra burst único
 
-    particle:Emit(20) -- 👈 dispara 20 corações UMA vez
+    particle:Emit(2) -- 👈 dispara 2 corações UMA vez
 
     -- ============ SOM DO CLIMAX ============
     local sound = Instance.new("Sound", hrp)
